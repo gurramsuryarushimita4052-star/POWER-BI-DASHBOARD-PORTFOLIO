@@ -1,0 +1,4 @@
+Total Revenue = SUM(Ecommerce[Order Value])
+Total Orders = DISTINCTCOUNT(Ecommerce[Order ID])
+Average Order Value = DIVIDE([Total Revenue], [Total Orders])
+Returned Orders = CALCULATE([Total Orders], Ecommerce[Order Status] = "Returned")

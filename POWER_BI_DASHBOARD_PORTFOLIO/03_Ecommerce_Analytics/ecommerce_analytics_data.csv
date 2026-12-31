@@ -1,0 +1,301 @@
+﻿Order ID,Order Date,Customer ID,Region,Category,Quantity,Unit Price,Order Value,Sales Channel,Payment Method,Order Status
+O0001,2025-09-06,C074,Central,Furniture,4,1499,5996,Website,UPI,Returned
+O0002,2025-11-13,C078,West,Technology,4,299,1196,Mobile App,Debit Card,Shipped
+O0003,2025-09-01,C118,East,Furniture,1,1499,1499,Website,Debit Card,Returned
+O0004,2025-09-09,C110,North,Technology,3,499,1497,Website,Debit Card,Cancelled
+O0005,2025-08-02,C078,North,Technology,3,499,1497,Mobile App,UPI,Cancelled
+O0006,2025-09-22,C112,East,Technology,4,2499,9996,Marketplace,UPI,Delivered
+O0007,2025-09-17,C052,South,Office Supplies,3,1499,4497,Marketplace,Credit Card,Shipped
+O0008,2025-04-13,C108,North,Technology,2,2499,4998,Website,Net Banking,Delivered
+O0009,2025-04-12,C036,East,Furniture,3,1499,4497,Marketplace,Net Banking,Delivered
+O0010,2025-07-10,C063,Central,Furniture,1,299,299,Website,Net Banking,Returned
+O0011,2025-05-13,C096,North,Furniture,3,299,897,Website,Net Banking,Delivered
+O0012,2025-10-20,C100,South,Technology,2,2499,4998,Marketplace,UPI,Shipped
+O0013,2025-07-29,C066,North,Office Supplies,3,1499,4497,Website,Net Banking,Shipped
+O0014,2025-01-05,C029,East,Office Supplies,2,999,1998,Mobile App,Debit Card,Cancelled
+O0015,2025-06-28,C059,East,Technology,4,2499,9996,Mobile App,Debit Card,Cancelled
+O0016,2025-01-04,C066,East,Office Supplies,5,199,995,Marketplace,Debit Card,Returned
+O0017,2025-02-02,C044,East,Office Supplies,1,799,799,Mobile App,Debit Card,Returned
+O0018,2025-03-18,C067,South,Technology,3,299,897,Marketplace,Net Banking,Returned
+O0019,2025-01-14,C084,West,Furniture,2,1499,2998,Mobile App,Net Banking,Cancelled
+O0020,2025-01-19,C075,Central,Technology,4,1499,5996,Mobile App,UPI,Cancelled
+O0021,2025-06-03,C109,South,Office Supplies,3,999,2997,Marketplace,UPI,Returned
+O0022,2025-03-07,C095,East,Office Supplies,1,799,799,Marketplace,UPI,Returned
+O0023,2025-07-01,C029,East,Furniture,1,299,299,Mobile App,Debit Card,Returned
+O0024,2025-08-26,C109,North,Furniture,5,499,2495,Website,Credit Card,Cancelled
+O0025,2025-03-03,C112,West,Office Supplies,2,999,1998,Mobile App,Net Banking,Delivered
+O0026,2025-04-13,C044,West,Office Supplies,2,299,598,Mobile App,UPI,Returned
+O0027,2025-02-11,C063,East,Office Supplies,2,2499,4998,Website,Debit Card,Delivered
+O0028,2025-05-21,C027,South,Office Supplies,1,799,799,Website,Net Banking,Delivered
+O0029,2025-08-11,C082,West,Furniture,2,999,1998,Mobile App,Net Banking,Cancelled
+O0030,2025-10-01,C026,East,Technology,1,199,199,Mobile App,UPI,Delivered
+O0031,2025-05-08,C029,East,Furniture,1,1499,1499,Website,Credit Card,Cancelled
+O0032,2025-06-06,C022,North,Technology,5,999,4995,Mobile App,Debit Card,Cancelled
+O0033,2025-09-26,C044,West,Office Supplies,5,999,4995,Website,Debit Card,Cancelled
+O0034,2025-04-07,C022,West,Technology,3,2499,7497,Website,UPI,Shipped
+O0035,2025-01-12,C076,Central,Technology,2,1499,2998,Website,Debit Card,Delivered
+O0036,2025-05-11,C099,Central,Office Supplies,4,1499,5996,Website,Credit Card,Delivered
+O0037,2025-12-20,C015,West,Furniture,1,199,199,Mobile App,Credit Card,Returned
+O0038,2025-03-20,C027,North,Furniture,4,1499,5996,Mobile App,Credit Card,Returned
+O0039,2025-12-25,C018,West,Technology,5,999,4995,Marketplace,Credit Card,Returned
+O0040,2025-02-24,C064,South,Office Supplies,1,2499,2499,Website,Debit Card,Shipped
+O0041,2025-07-29,C038,South,Technology,3,1499,4497,Marketplace,Net Banking,Shipped
+O0042,2025-05-01,C001,North,Office Supplies,4,499,1996,Website,Credit Card,Cancelled
+O0043,2025-09-19,C010,North,Furniture,2,199,398,Marketplace,UPI,Cancelled
+O0044,2025-08-26,C007,North,Technology,3,499,1497,Website,Debit Card,Returned
+O0045,2025-03-01,C013,North,Technology,3,799,2397,Website,UPI,Returned
+O0046,2025-11-15,C035,North,Furniture,3,799,2397,Mobile App,UPI,Delivered
+O0047,2025-08-22,C035,West,Office Supplies,4,799,3196,Mobile App,Net Banking,Shipped
+O0048,2025-12-23,C093,North,Technology,1,299,299,Website,Net Banking,Cancelled
+O0049,2025-08-13,C024,Central,Furniture,5,1499,7495,Mobile App,Credit Card,Shipped
+O0050,2025-02-27,C114,West,Furniture,4,799,3196,Website,Credit Card,Returned
+O0051,2025-12-27,C112,Central,Office Supplies,3,199,597,Marketplace,UPI,Returned
+O0052,2025-12-19,C090,Central,Technology,5,999,4995,Mobile App,UPI,Cancelled
+O0053,2025-12-13,C083,West,Technology,3,1499,4497,Marketplace,Credit Card,Delivered
+O0054,2025-08-29,C110,West,Technology,2,999,1998,Website,Net Banking,Returned
+O0055,2025-05-23,C007,Central,Technology,2,499,998,Marketplace,Net Banking,Cancelled
+O0056,2025-08-24,C057,Central,Furniture,2,199,398,Website,Net Banking,Cancelled
+O0057,2025-09-12,C096,North,Technology,3,199,597,Mobile App,Net Banking,Delivered
+O0058,2025-01-01,C106,North,Office Supplies,5,999,4995,Marketplace,Debit Card,Shipped
+O0059,2025-07-06,C106,North,Technology,4,499,1996,Mobile App,Debit Card,Cancelled
+O0060,2025-08-20,C015,North,Office Supplies,3,1499,4497,Website,Credit Card,Returned
+O0061,2025-11-21,C103,East,Office Supplies,3,2499,7497,Marketplace,Debit Card,Delivered
+O0062,2025-09-10,C018,West,Technology,1,299,299,Mobile App,UPI,Shipped
+O0063,2025-07-21,C028,West,Technology,1,2499,2499,Marketplace,Debit Card,Delivered
+O0064,2025-11-21,C108,Central,Technology,4,199,796,Mobile App,Net Banking,Shipped
+O0065,2025-09-29,C095,North,Office Supplies,4,199,796,Mobile App,Net Banking,Shipped
+O0066,2025-03-07,C014,West,Office Supplies,5,299,1495,Marketplace,Debit Card,Cancelled
+O0067,2025-12-21,C098,South,Furniture,4,999,3996,Mobile App,Debit Card,Returned
+O0068,2025-03-10,C018,West,Office Supplies,4,2499,9996,Marketplace,Debit Card,Returned
+O0069,2025-04-22,C026,South,Office Supplies,5,1499,7495,Marketplace,Debit Card,Returned
+O0070,2025-11-29,C023,Central,Office Supplies,2,1499,2998,Marketplace,Debit Card,Delivered
+O0071,2025-09-03,C075,Central,Office Supplies,3,999,2997,Marketplace,Net Banking,Returned
+O0072,2025-01-07,C067,North,Technology,4,2499,9996,Mobile App,UPI,Delivered
+O0073,2025-05-17,C097,South,Furniture,1,299,299,Marketplace,Debit Card,Shipped
+O0074,2025-06-01,C027,Central,Technology,1,1499,1499,Mobile App,Net Banking,Delivered
+O0075,2025-12-12,C095,Central,Technology,5,2499,12495,Marketplace,Net Banking,Shipped
+O0076,2025-12-23,C037,North,Furniture,5,2499,12495,Mobile App,Net Banking,Returned
+O0077,2025-01-07,C096,East,Technology,5,199,995,Marketplace,Net Banking,Shipped
+O0078,2025-10-29,C070,Central,Technology,3,2499,7497,Marketplace,UPI,Returned
+O0079,2025-12-16,C010,South,Technology,4,299,1196,Marketplace,Credit Card,Cancelled
+O0080,2025-05-23,C072,East,Technology,1,799,799,Website,Debit Card,Delivered
+O0081,2025-12-30,C120,South,Technology,3,799,2397,Website,Debit Card,Delivered
+O0082,2025-12-05,C039,West,Office Supplies,5,2499,12495,Marketplace,Debit Card,Delivered
+O0083,2025-04-23,C024,Central,Technology,3,999,2997,Marketplace,UPI,Cancelled
+O0084,2025-07-26,C012,East,Technology,5,999,4995,Website,Debit Card,Returned
+O0085,2025-04-22,C097,Central,Office Supplies,3,499,1497,Mobile App,Credit Card,Delivered
+O0086,2025-05-04,C116,Central,Office Supplies,3,799,2397,Website,Credit Card,Returned
+O0087,2025-02-28,C050,East,Office Supplies,4,2499,9996,Marketplace,Debit Card,Delivered
+O0088,2025-07-11,C066,Central,Furniture,5,2499,12495,Mobile App,Credit Card,Returned
+O0089,2025-09-21,C011,North,Technology,2,499,998,Marketplace,Credit Card,Delivered
+O0090,2025-11-19,C100,South,Office Supplies,2,1499,2998,Mobile App,Credit Card,Shipped
+O0091,2025-12-26,C113,West,Office Supplies,5,2499,12495,Website,UPI,Delivered
+O0092,2025-06-19,C005,North,Technology,4,1499,5996,Website,UPI,Returned
+O0093,2025-10-22,C106,South,Furniture,5,199,995,Mobile App,Net Banking,Cancelled
+O0094,2025-06-11,C003,West,Office Supplies,4,799,3196,Website,Credit Card,Delivered
+O0095,2025-12-25,C109,North,Furniture,5,199,995,Marketplace,Credit Card,Returned
+O0096,2025-02-14,C037,West,Furniture,3,999,2997,Mobile App,Credit Card,Cancelled
+O0097,2025-04-23,C018,West,Office Supplies,2,999,1998,Mobile App,UPI,Returned
+O0098,2025-10-11,C112,Central,Technology,3,199,597,Website,Credit Card,Delivered
+O0099,2025-07-21,C069,Central,Technology,5,999,4995,Mobile App,UPI,Returned
+O0100,2025-11-27,C109,Central,Technology,2,799,1598,Website,UPI,Shipped
+O0101,2025-05-10,C025,North,Technology,5,2499,12495,Marketplace,Credit Card,Cancelled
+O0102,2025-05-29,C086,North,Furniture,5,199,995,Website,UPI,Cancelled
+O0103,2025-03-07,C086,South,Technology,3,499,1497,Mobile App,Credit Card,Shipped
+O0104,2025-08-19,C043,Central,Office Supplies,3,799,2397,Mobile App,UPI,Returned
+O0105,2025-03-28,C001,East,Technology,3,799,2397,Website,Net Banking,Returned
+O0106,2025-12-14,C094,East,Furniture,3,299,897,Mobile App,Net Banking,Returned
+O0107,2025-10-10,C014,South,Office Supplies,3,799,2397,Marketplace,Credit Card,Returned
+O0108,2025-04-11,C034,North,Office Supplies,2,999,1998,Website,Credit Card,Delivered
+O0109,2025-07-27,C099,Central,Technology,5,999,4995,Website,Debit Card,Cancelled
+O0110,2025-07-20,C029,Central,Office Supplies,2,499,998,Mobile App,UPI,Cancelled
+O0111,2025-02-16,C051,East,Office Supplies,5,999,4995,Website,UPI,Shipped
+O0112,2025-08-17,C021,South,Office Supplies,5,299,1495,Marketplace,UPI,Cancelled
+O0113,2025-04-23,C098,West,Technology,3,199,597,Website,Debit Card,Returned
+O0114,2025-12-09,C027,Central,Furniture,2,199,398,Mobile App,Net Banking,Cancelled
+O0115,2025-11-29,C042,North,Office Supplies,1,199,199,Marketplace,Debit Card,Returned
+O0116,2025-10-19,C023,West,Office Supplies,5,999,4995,Mobile App,Debit Card,Delivered
+O0117,2025-07-12,C117,South,Office Supplies,5,499,2495,Mobile App,Debit Card,Returned
+O0118,2025-09-04,C114,Central,Technology,4,2499,9996,Marketplace,UPI,Cancelled
+O0119,2025-02-09,C066,East,Technology,2,299,598,Website,UPI,Shipped
+O0120,2025-03-02,C085,South,Furniture,3,999,2997,Mobile App,Credit Card,Cancelled
+O0121,2025-04-18,C076,South,Office Supplies,4,799,3196,Mobile App,Credit Card,Shipped
+O0122,2025-10-21,C076,South,Technology,1,299,299,Marketplace,Credit Card,Shipped
+O0123,2025-05-13,C119,South,Office Supplies,1,299,299,Mobile App,Credit Card,Returned
+O0124,2025-08-18,C078,West,Furniture,1,299,299,Website,UPI,Cancelled
+O0125,2025-10-26,C106,South,Office Supplies,5,299,1495,Marketplace,Debit Card,Shipped
+O0126,2025-11-02,C076,North,Technology,3,799,2397,Mobile App,Net Banking,Shipped
+O0127,2025-04-14,C067,Central,Office Supplies,1,199,199,Mobile App,UPI,Delivered
+O0128,2025-11-11,C077,North,Office Supplies,2,799,1598,Marketplace,Credit Card,Delivered
+O0129,2025-03-08,C116,Central,Office Supplies,4,1499,5996,Website,Net Banking,Cancelled
+O0130,2025-01-23,C090,Central,Furniture,3,2499,7497,Website,Net Banking,Cancelled
+O0131,2025-12-23,C074,North,Furniture,3,999,2997,Website,Debit Card,Cancelled
+O0132,2025-02-12,C037,Central,Office Supplies,2,2499,4998,Mobile App,Debit Card,Shipped
+O0133,2025-01-04,C074,Central,Technology,1,1499,1499,Marketplace,Credit Card,Cancelled
+O0134,2025-06-11,C053,East,Technology,2,1499,2998,Website,Net Banking,Returned
+O0135,2025-10-02,C055,Central,Furniture,3,2499,7497,Marketplace,Debit Card,Cancelled
+O0136,2025-10-10,C101,Central,Furniture,2,799,1598,Website,Debit Card,Cancelled
+O0137,2025-10-23,C045,West,Office Supplies,3,499,1497,Website,Credit Card,Shipped
+O0138,2025-12-25,C021,North,Technology,4,2499,9996,Marketplace,Net Banking,Returned
+O0139,2025-12-23,C088,North,Technology,5,999,4995,Mobile App,Credit Card,Delivered
+O0140,2025-11-04,C056,North,Technology,2,799,1598,Mobile App,UPI,Returned
+O0141,2025-01-20,C093,West,Furniture,1,999,999,Marketplace,Debit Card,Delivered
+O0142,2025-09-11,C057,North,Technology,2,1499,2998,Marketplace,Debit Card,Shipped
+O0143,2025-11-03,C066,Central,Office Supplies,1,2499,2499,Website,UPI,Delivered
+O0144,2025-12-02,C001,South,Technology,3,299,897,Mobile App,Net Banking,Returned
+O0145,2025-10-28,C026,Central,Technology,4,799,3196,Marketplace,Credit Card,Delivered
+O0146,2025-10-14,C118,Central,Furniture,5,499,2495,Mobile App,Debit Card,Shipped
+O0147,2025-08-21,C120,West,Office Supplies,5,299,1495,Website,Debit Card,Shipped
+O0148,2025-02-24,C072,North,Office Supplies,4,999,3996,Mobile App,Debit Card,Delivered
+O0149,2025-10-03,C105,Central,Furniture,5,499,2495,Marketplace,Net Banking,Cancelled
+O0150,2025-05-05,C097,East,Furniture,5,799,3995,Marketplace,Net Banking,Delivered
+O0151,2025-05-13,C009,West,Office Supplies,4,199,796,Website,UPI,Returned
+O0152,2025-09-22,C069,North,Office Supplies,4,499,1996,Mobile App,UPI,Returned
+O0153,2025-12-11,C096,East,Technology,1,799,799,Marketplace,UPI,Cancelled
+O0154,2025-04-22,C115,Central,Furniture,3,499,1497,Website,UPI,Cancelled
+O0155,2025-05-04,C112,East,Technology,2,299,598,Website,UPI,Shipped
+O0156,2025-03-21,C100,North,Technology,5,499,2495,Website,Net Banking,Delivered
+O0157,2025-09-04,C048,Central,Furniture,5,199,995,Mobile App,Debit Card,Cancelled
+O0158,2025-09-19,C036,West,Technology,2,2499,4998,Marketplace,UPI,Delivered
+O0159,2025-08-05,C062,Central,Technology,5,2499,12495,Marketplace,Debit Card,Cancelled
+O0160,2025-03-03,C090,Central,Furniture,2,799,1598,Mobile App,Credit Card,Delivered
+O0161,2025-10-25,C013,East,Furniture,2,799,1598,Marketplace,Debit Card,Shipped
+O0162,2025-05-02,C035,West,Office Supplies,5,499,2495,Mobile App,Debit Card,Shipped
+O0163,2025-04-18,C054,East,Furniture,4,799,3196,Mobile App,Debit Card,Cancelled
+O0164,2025-03-09,C074,South,Technology,2,999,1998,Marketplace,Debit Card,Shipped
+O0165,2025-07-15,C026,South,Office Supplies,5,799,3995,Website,Net Banking,Delivered
+O0166,2025-09-13,C018,Central,Office Supplies,2,799,1598,Marketplace,Debit Card,Cancelled
+O0167,2025-10-15,C110,Central,Technology,3,499,1497,Mobile App,Credit Card,Shipped
+O0168,2025-05-11,C061,North,Furniture,1,299,299,Marketplace,Debit Card,Returned
+O0169,2025-10-14,C072,East,Furniture,3,499,1497,Website,Net Banking,Delivered
+O0170,2025-12-14,C078,South,Office Supplies,3,2499,7497,Marketplace,UPI,Returned
+O0171,2025-12-11,C066,West,Office Supplies,3,499,1497,Mobile App,Credit Card,Cancelled
+O0172,2025-08-26,C081,South,Technology,5,499,2495,Marketplace,Debit Card,Cancelled
+O0173,2025-07-27,C109,North,Technology,5,999,4995,Website,Debit Card,Shipped
+O0174,2025-12-01,C038,East,Office Supplies,3,499,1497,Marketplace,Net Banking,Returned
+O0175,2025-07-05,C096,Central,Office Supplies,4,2499,9996,Mobile App,Net Banking,Shipped
+O0176,2025-01-12,C017,South,Office Supplies,2,2499,4998,Mobile App,Credit Card,Shipped
+O0177,2025-02-22,C013,North,Furniture,2,799,1598,Marketplace,Credit Card,Delivered
+O0178,2025-02-12,C014,East,Office Supplies,4,999,3996,Website,Credit Card,Cancelled
+O0179,2025-05-07,C095,East,Furniture,3,299,897,Marketplace,UPI,Shipped
+O0180,2025-03-29,C004,North,Office Supplies,5,2499,12495,Mobile App,Debit Card,Cancelled
+O0181,2025-10-04,C120,East,Office Supplies,4,2499,9996,Mobile App,UPI,Shipped
+O0182,2025-08-22,C081,Central,Furniture,5,999,4995,Marketplace,Debit Card,Returned
+O0183,2025-04-27,C104,North,Furniture,4,999,3996,Mobile App,Debit Card,Cancelled
+O0184,2025-06-05,C002,North,Office Supplies,3,299,897,Website,Debit Card,Returned
+O0185,2025-01-05,C089,West,Furniture,4,999,3996,Mobile App,Credit Card,Cancelled
+O0186,2025-04-29,C102,North,Office Supplies,3,999,2997,Mobile App,UPI,Cancelled
+O0187,2025-07-22,C032,South,Office Supplies,5,799,3995,Marketplace,Net Banking,Cancelled
+O0188,2025-02-10,C055,South,Office Supplies,2,499,998,Marketplace,Debit Card,Returned
+O0189,2025-05-18,C053,South,Technology,5,2499,12495,Website,UPI,Returned
+O0190,2025-08-22,C080,West,Furniture,1,1499,1499,Marketplace,Net Banking,Shipped
+O0191,2025-03-19,C007,Central,Technology,3,199,597,Website,Credit Card,Returned
+O0192,2025-08-13,C094,North,Technology,3,299,897,Website,UPI,Delivered
+O0193,2025-06-25,C054,East,Furniture,4,299,1196,Mobile App,Net Banking,Delivered
+O0194,2025-03-16,C008,East,Furniture,3,199,597,Website,Net Banking,Shipped
+O0195,2025-05-09,C105,West,Technology,2,2499,4998,Website,UPI,Cancelled
+O0196,2025-01-18,C026,West,Office Supplies,4,299,1196,Website,UPI,Cancelled
+O0197,2025-06-09,C120,East,Technology,4,1499,5996,Marketplace,Credit Card,Delivered
+O0198,2025-11-23,C039,South,Furniture,3,799,2397,Website,UPI,Delivered
+O0199,2025-08-11,C042,North,Technology,2,1499,2998,Mobile App,Credit Card,Cancelled
+O0200,2025-01-22,C075,West,Office Supplies,2,199,398,Marketplace,UPI,Returned
+O0201,2025-03-22,C064,North,Office Supplies,1,299,299,Marketplace,Debit Card,Delivered
+O0202,2025-11-27,C020,Central,Technology,1,499,499,Website,Net Banking,Shipped
+O0203,2025-11-27,C097,East,Furniture,3,999,2997,Marketplace,UPI,Delivered
+O0204,2025-03-10,C033,North,Furniture,4,499,1996,Marketplace,Net Banking,Returned
+O0205,2025-09-08,C025,Central,Technology,5,1499,7495,Marketplace,Debit Card,Returned
+O0206,2025-11-03,C118,Central,Technology,4,499,1996,Website,UPI,Cancelled
+O0207,2025-05-15,C070,East,Furniture,3,2499,7497,Website,Net Banking,Shipped
+O0208,2025-07-06,C100,Central,Technology,1,999,999,Mobile App,Credit Card,Cancelled
+O0209,2025-12-16,C064,Central,Technology,2,999,1998,Marketplace,Debit Card,Returned
+O0210,2025-06-14,C015,North,Office Supplies,4,1499,5996,Marketplace,Credit Card,Delivered
+O0211,2025-01-17,C026,North,Furniture,2,299,598,Website,Credit Card,Delivered
+O0212,2025-07-18,C085,West,Office Supplies,5,1499,7495,Marketplace,Debit Card,Delivered
+O0213,2025-11-07,C092,North,Technology,3,299,897,Website,Net Banking,Delivered
+O0214,2025-11-24,C008,East,Office Supplies,4,2499,9996,Marketplace,Net Banking,Returned
+O0215,2025-11-12,C035,Central,Technology,1,2499,2499,Marketplace,Credit Card,Returned
+O0216,2025-09-23,C013,North,Office Supplies,1,299,299,Website,Net Banking,Shipped
+O0217,2025-12-03,C032,Central,Office Supplies,2,999,1998,Website,Net Banking,Delivered
+O0218,2025-12-12,C059,West,Technology,5,499,2495,Website,UPI,Cancelled
+O0219,2025-12-03,C021,Central,Office Supplies,5,499,2495,Mobile App,Debit Card,Returned
+O0220,2025-07-10,C053,West,Office Supplies,5,499,2495,Mobile App,UPI,Shipped
+O0221,2025-10-09,C119,East,Furniture,4,2499,9996,Mobile App,Net Banking,Cancelled
+O0222,2025-01-18,C037,Central,Technology,1,1499,1499,Marketplace,UPI,Returned
+O0223,2025-04-24,C028,East,Technology,1,499,499,Marketplace,Debit Card,Shipped
+O0224,2025-08-24,C046,South,Technology,1,199,199,Mobile App,Debit Card,Shipped
+O0225,2025-06-03,C012,Central,Furniture,2,499,998,Marketplace,UPI,Delivered
+O0226,2025-09-05,C023,West,Office Supplies,3,2499,7497,Marketplace,Credit Card,Returned
+O0227,2025-10-23,C049,North,Technology,1,1499,1499,Mobile App,Debit Card,Cancelled
+O0228,2025-03-03,C112,South,Office Supplies,4,2499,9996,Marketplace,Credit Card,Cancelled
+O0229,2025-09-26,C006,East,Office Supplies,1,499,499,Marketplace,UPI,Returned
+O0230,2025-04-24,C020,North,Office Supplies,5,1499,7495,Marketplace,Net Banking,Cancelled
+O0231,2025-09-16,C012,South,Furniture,5,999,4995,Mobile App,Net Banking,Shipped
+O0232,2025-02-12,C061,Central,Office Supplies,2,499,998,Website,Net Banking,Returned
+O0233,2025-09-14,C056,South,Technology,1,799,799,Mobile App,UPI,Cancelled
+O0234,2025-10-20,C026,Central,Office Supplies,4,1499,5996,Marketplace,UPI,Shipped
+O0235,2025-08-09,C042,Central,Technology,1,499,499,Website,Net Banking,Cancelled
+O0236,2025-04-08,C042,East,Office Supplies,3,499,1497,Marketplace,Credit Card,Returned
+O0237,2025-11-12,C106,West,Office Supplies,2,499,998,Website,Net Banking,Delivered
+O0238,2025-12-17,C048,South,Office Supplies,2,299,598,Website,Credit Card,Delivered
+O0239,2025-03-17,C112,East,Technology,2,999,1998,Mobile App,Credit Card,Returned
+O0240,2025-01-12,C043,South,Office Supplies,4,799,3196,Marketplace,UPI,Shipped
+O0241,2025-05-13,C071,West,Office Supplies,5,999,4995,Marketplace,UPI,Delivered
+O0242,2025-12-06,C068,North,Furniture,4,999,3996,Website,Credit Card,Returned
+O0243,2025-12-23,C080,East,Technology,2,2499,4998,Mobile App,Credit Card,Delivered
+O0244,2025-05-19,C085,East,Technology,4,1499,5996,Website,Debit Card,Cancelled
+O0245,2025-09-18,C091,North,Furniture,2,799,1598,Mobile App,Credit Card,Shipped
+O0246,2025-08-23,C072,North,Technology,2,999,1998,Website,Debit Card,Returned
+O0247,2025-03-22,C003,East,Office Supplies,4,799,3196,Mobile App,Debit Card,Returned
+O0248,2025-05-22,C104,North,Office Supplies,2,999,1998,Mobile App,Net Banking,Delivered
+O0249,2025-04-26,C020,East,Furniture,5,499,2495,Marketplace,UPI,Delivered
+O0250,2025-12-14,C079,South,Furniture,4,999,3996,Website,UPI,Cancelled
+O0251,2025-06-18,C058,Central,Technology,3,999,2997,Website,UPI,Shipped
+O0252,2025-12-19,C091,Central,Technology,2,499,998,Mobile App,UPI,Shipped
+O0253,2025-10-13,C069,North,Technology,3,199,597,Mobile App,UPI,Delivered
+O0254,2025-07-30,C039,West,Office Supplies,3,799,2397,Marketplace,Debit Card,Shipped
+O0255,2025-03-09,C024,North,Office Supplies,2,199,398,Marketplace,Debit Card,Shipped
+O0256,2025-04-29,C088,North,Furniture,5,299,1495,Website,Net Banking,Shipped
+O0257,2025-11-06,C061,East,Technology,5,2499,12495,Mobile App,Net Banking,Cancelled
+O0258,2025-04-09,C029,North,Furniture,2,299,598,Website,Debit Card,Cancelled
+O0259,2025-12-10,C026,South,Technology,2,1499,2998,Website,Net Banking,Cancelled
+O0260,2025-08-23,C114,South,Furniture,3,2499,7497,Mobile App,Credit Card,Cancelled
+O0261,2025-11-10,C096,Central,Office Supplies,3,799,2397,Marketplace,Credit Card,Delivered
+O0262,2025-01-22,C113,South,Office Supplies,4,799,3196,Marketplace,Net Banking,Delivered
+O0263,2025-09-22,C098,North,Technology,5,799,3995,Mobile App,Net Banking,Cancelled
+O0264,2025-05-27,C060,South,Furniture,3,2499,7497,Mobile App,Credit Card,Shipped
+O0265,2025-11-27,C058,North,Office Supplies,4,2499,9996,Marketplace,Credit Card,Shipped
+O0266,2025-10-07,C018,West,Furniture,5,1499,7495,Mobile App,Net Banking,Delivered
+O0267,2025-10-30,C115,South,Furniture,2,799,1598,Website,Debit Card,Returned
+O0268,2025-03-05,C012,North,Office Supplies,2,1499,2998,Mobile App,Debit Card,Delivered
+O0269,2025-07-16,C094,Central,Office Supplies,5,1499,7495,Website,Net Banking,Cancelled
+O0270,2025-03-29,C117,East,Office Supplies,1,2499,2499,Marketplace,UPI,Shipped
+O0271,2025-12-31,C007,West,Furniture,2,299,598,Mobile App,Net Banking,Returned
+O0272,2025-03-09,C026,North,Office Supplies,2,199,398,Mobile App,Credit Card,Cancelled
+O0273,2025-09-13,C070,North,Office Supplies,4,2499,9996,Mobile App,UPI,Shipped
+O0274,2025-09-01,C059,West,Furniture,5,1499,7495,Website,Credit Card,Shipped
+O0275,2025-11-14,C081,Central,Technology,5,499,2495,Website,UPI,Shipped
+O0276,2025-06-28,C005,South,Technology,1,1499,1499,Marketplace,Debit Card,Returned
+O0277,2025-02-25,C054,South,Technology,1,199,199,Marketplace,Debit Card,Shipped
+O0278,2025-10-24,C047,North,Technology,4,1499,5996,Mobile App,Debit Card,Returned
+O0279,2025-02-04,C098,West,Office Supplies,4,2499,9996,Website,Debit Card,Cancelled
+O0280,2025-12-22,C111,East,Furniture,2,199,398,Marketplace,Net Banking,Shipped
+O0281,2025-01-30,C014,Central,Office Supplies,2,999,1998,Marketplace,Credit Card,Cancelled
+O0282,2025-12-28,C037,West,Office Supplies,5,2499,12495,Mobile App,Debit Card,Returned
+O0283,2025-10-16,C064,Central,Office Supplies,2,999,1998,Marketplace,Net Banking,Cancelled
+O0284,2025-04-30,C091,East,Technology,2,999,1998,Website,Credit Card,Delivered
+O0285,2025-03-02,C095,South,Office Supplies,4,1499,5996,Mobile App,Net Banking,Delivered
+O0286,2025-10-14,C104,South,Technology,3,499,1497,Marketplace,UPI,Returned
+O0287,2025-02-04,C040,East,Office Supplies,3,2499,7497,Marketplace,Debit Card,Delivered
+O0288,2025-06-20,C044,West,Office Supplies,1,1499,1499,Marketplace,Credit Card,Shipped
+O0289,2025-06-23,C119,West,Furniture,2,499,998,Website,UPI,Cancelled
+O0290,2025-08-24,C115,Central,Furniture,2,1499,2998,Mobile App,Net Banking,Delivered
+O0291,2025-10-17,C093,East,Office Supplies,5,499,2495,Marketplace,Credit Card,Shipped
+O0292,2025-06-19,C103,East,Technology,5,1499,7495,Website,Debit Card,Delivered
+O0293,2025-11-17,C069,South,Office Supplies,3,799,2397,Marketplace,Net Banking,Shipped
+O0294,2025-06-07,C091,East,Office Supplies,5,199,995,Website,Debit Card,Cancelled
+O0295,2025-05-02,C048,West,Furniture,1,799,799,Website,Debit Card,Shipped
+O0296,2025-01-20,C100,South,Technology,1,499,499,Mobile App,Credit Card,Cancelled
+O0297,2025-04-08,C044,West,Office Supplies,5,299,1495,Marketplace,Debit Card,Returned
+O0298,2025-02-20,C106,Central,Office Supplies,2,2499,4998,Website,UPI,Delivered
+O0299,2025-09-25,C015,North,Furniture,4,799,3196,Website,Credit Card,Returned
+O0300,2025-02-22,C067,East,Technology,4,199,796,Marketplace,Debit Card,Shipped

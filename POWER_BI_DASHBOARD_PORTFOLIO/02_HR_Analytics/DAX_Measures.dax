@@ -1,0 +1,4 @@
+Total Employees = DISTINCTCOUNT(HR[Employee ID])
+Active Employees = CALCULATE([Total Employees], HR[Employment Status] = "Active")
+Resigned Employees = CALCULATE([Total Employees], HR[Employment Status] = "Resigned")
+Average Salary = AVERAGE(HR[Annual Salary])

@@ -1,0 +1,251 @@
+﻿Customer ID,Age,Gender,Region,Customer Segment,Preferred Channel,Visits,Total Spend,Average Spend per Visit
+C0001,38,Male,East,Loyal,In Store,7,871,124.43
+C0002,60,Female,South,Loyal,Online,9,531,59.0
+C0003,18,Female,South,Loyal,Mobile,17,2342,137.76
+C0004,38,Other,East,Returning,Online,5,1160,232.0
+C0005,22,Male,Central,At Risk,Online,20,1325,66.25
+C0006,26,Other,North,New,In Store,16,168,10.5
+C0007,21,Male,South,At Risk,Mobile,14,402,28.71
+C0008,40,Female,Central,New,In Store,11,1329,120.82
+C0009,54,Other,West,New,In Store,3,589,196.33
+C0010,37,Female,South,Returning,Mobile,16,1956,122.25
+C0011,34,Female,East,Loyal,In Store,13,1538,118.31
+C0012,49,Male,North,Loyal,In Store,3,173,57.67
+C0013,47,Male,Central,Returning,Mobile,10,749,74.9
+C0014,24,Other,North,Loyal,Mobile,27,1711,63.37
+C0015,59,Male,Central,At Risk,In Store,26,340,13.08
+C0016,55,Other,South,Returning,In Store,8,1743,217.88
+C0017,42,Female,Central,At Risk,In Store,11,320,29.09
+C0018,54,Other,South,Returning,Mobile,18,1451,80.61
+C0019,60,Other,Central,At Risk,Online,24,369,15.38
+C0020,55,Male,Central,New,In Store,15,2491,166.07
+C0021,29,Female,Central,New,Mobile,13,1311,100.85
+C0022,70,Male,East,At Risk,Mobile,25,2492,99.68
+C0023,60,Female,South,New,Online,3,301,100.33
+C0024,60,Other,East,At Risk,Mobile,15,661,44.07
+C0025,54,Female,East,Loyal,Mobile,7,1881,268.71
+C0026,68,Male,East,New,Mobile,30,1297,43.23
+C0027,18,Female,East,New,In Store,13,2140,164.62
+C0028,53,Other,Central,Loyal,Online,1,267,267.0
+C0029,36,Male,Central,At Risk,Mobile,8,177,22.12
+C0030,38,Male,West,Returning,Mobile,13,1617,124.38
+C0031,29,Female,Central,At Risk,In Store,5,1995,399.0
+C0032,44,Other,South,Returning,Online,10,681,68.1
+C0033,22,Other,West,At Risk,Online,5,114,22.8
+C0034,23,Male,West,At Risk,Mobile,21,612,29.14
+C0035,29,Male,Central,At Risk,In Store,17,1911,112.41
+C0036,40,Male,Central,New,Mobile,6,974,162.33
+C0037,49,Other,East,At Risk,Mobile,23,1019,44.3
+C0038,54,Female,Central,At Risk,Mobile,2,1553,776.5
+C0039,41,Male,North,Returning,Mobile,19,513,27.0
+C0040,64,Male,West,New,Mobile,28,2206,78.79
+C0041,57,Male,North,Loyal,Mobile,8,412,51.5
+C0042,21,Female,West,At Risk,Mobile,18,1457,80.94
+C0043,48,Male,West,Loyal,In Store,24,2400,100.0
+C0044,36,Other,Central,Loyal,Mobile,2,736,368.0
+C0045,68,Female,West,Returning,Mobile,9,2358,262.0
+C0046,21,Other,Central,New,In Store,26,1245,47.88
+C0047,49,Other,North,Loyal,In Store,5,387,77.4
+C0048,26,Male,North,New,Mobile,9,1200,133.33
+C0049,29,Female,West,Loyal,Online,24,2473,103.04
+C0050,34,Female,Central,New,In Store,16,1017,63.56
+C0051,23,Female,West,At Risk,In Store,20,644,32.2
+C0052,33,Other,South,Returning,Mobile,24,1852,77.17
+C0053,64,Other,East,New,Online,2,1463,731.5
+C0054,28,Male,East,At Risk,Mobile,13,1950,150.0
+C0055,66,Male,West,At Risk,In Store,8,2231,278.88
+C0056,27,Male,North,Loyal,In Store,28,2222,79.36
+C0057,42,Other,North,New,Mobile,17,1343,79.0
+C0058,58,Male,Central,Loyal,In Store,28,1499,53.54
+C0059,35,Female,East,At Risk,In Store,26,1143,43.96
+C0060,67,Other,Central,Returning,Mobile,24,1040,43.33
+C0061,39,Other,North,New,Online,11,786,71.45
+C0062,18,Other,North,At Risk,In Store,4,1734,433.5
+C0063,32,Female,North,New,Mobile,9,1210,134.44
+C0064,23,Other,South,New,Mobile,20,282,14.1
+C0065,25,Other,South,At Risk,Mobile,28,403,14.39
+C0066,66,Female,North,Returning,In Store,26,2368,91.08
+C0067,36,Female,West,Loyal,In Store,22,1962,89.18
+C0068,62,Female,North,Loyal,Online,9,1374,152.67
+C0069,42,Female,East,Loyal,Online,11,1641,149.18
+C0070,46,Female,Central,At Risk,Online,16,334,20.88
+C0071,59,Female,Central,At Risk,Online,4,2065,516.25
+C0072,57,Male,East,New,Online,30,485,16.17
+C0073,22,Other,East,At Risk,Online,19,338,17.79
+C0074,49,Other,North,New,Mobile,21,659,31.38
+C0075,42,Other,East,At Risk,Mobile,5,1141,228.2
+C0076,18,Male,West,At Risk,In Store,23,2161,93.96
+C0077,64,Female,North,At Risk,Mobile,18,337,18.72
+C0078,70,Other,Central,Loyal,In Store,4,2024,506.0
+C0079,61,Female,North,Loyal,Mobile,13,1290,99.23
+C0080,39,Male,East,Returning,Online,27,379,14.04
+C0081,53,Other,South,Loyal,Mobile,13,211,16.23
+C0082,42,Other,East,At Risk,Online,21,487,23.19
+C0083,58,Female,South,New,Online,24,1843,76.79
+C0084,19,Male,West,New,Mobile,8,2478,309.75
+C0085,59,Other,West,New,Online,16,1310,81.88
+C0086,39,Other,North,At Risk,Online,11,279,25.36
+C0087,31,Other,Central,Returning,Mobile,15,2192,146.13
+C0088,55,Female,North,Returning,In Store,30,1004,33.47
+C0089,59,Other,North,Returning,Mobile,16,128,8.0
+C0090,59,Female,North,Loyal,Online,1,584,584.0
+C0091,47,Other,North,New,Online,27,749,27.74
+C0092,49,Other,South,New,Online,26,2487,95.65
+C0093,45,Other,West,Loyal,Online,26,1431,55.04
+C0094,61,Female,East,Returning,Online,18,2409,133.83
+C0095,55,Female,North,Loyal,Online,11,760,69.09
+C0096,66,Other,East,Returning,In Store,6,1750,291.67
+C0097,33,Female,North,At Risk,Online,2,2433,1216.5
+C0098,19,Female,North,Returning,Online,3,2044,681.33
+C0099,63,Male,West,At Risk,Mobile,29,2481,85.55
+C0100,26,Other,East,At Risk,In Store,5,894,178.8
+C0101,33,Other,North,Returning,Mobile,20,764,38.2
+C0102,49,Male,East,At Risk,Online,21,410,19.52
+C0103,53,Female,Central,New,Mobile,7,1015,145.0
+C0104,41,Female,West,Returning,In Store,17,2260,132.94
+C0105,21,Female,West,At Risk,Online,4,843,210.75
+C0106,28,Other,East,Loyal,Online,2,226,113.0
+C0107,45,Other,West,New,Online,11,1079,98.09
+C0108,65,Other,South,Returning,Online,30,264,8.8
+C0109,49,Female,South,At Risk,Mobile,4,2159,539.75
+C0110,55,Female,East,Returning,Online,14,1385,98.93
+C0111,38,Female,West,Returning,In Store,4,982,245.5
+C0112,32,Other,West,New,In Store,16,351,21.94
+C0113,27,Other,West,Returning,In Store,30,935,31.17
+C0114,41,Other,South,Loyal,In Store,15,608,40.53
+C0115,30,Female,Central,New,In Store,5,1425,285.0
+C0116,26,Male,West,At Risk,Online,28,505,18.04
+C0117,66,Male,Central,Returning,Mobile,8,1457,182.12
+C0118,57,Other,South,New,In Store,19,746,39.26
+C0119,51,Female,Central,At Risk,In Store,28,2053,73.32
+C0120,35,Male,South,Returning,In Store,24,109,4.54
+C0121,45,Other,South,New,In Store,8,2423,302.88
+C0122,20,Other,Central,New,In Store,16,214,13.38
+C0123,51,Other,North,At Risk,In Store,16,1665,104.06
+C0124,33,Female,West,Returning,Online,18,390,21.67
+C0125,40,Other,North,New,In Store,8,1261,157.62
+C0126,60,Other,West,New,In Store,6,1298,216.33
+C0127,47,Other,West,Returning,In Store,28,617,22.04
+C0128,58,Other,North,New,In Store,23,1951,84.83
+C0129,62,Female,East,At Risk,In Store,17,1413,83.12
+C0130,62,Female,North,Loyal,Mobile,19,2271,119.53
+C0131,21,Other,East,New,Online,30,2158,71.93
+C0132,42,Other,North,Loyal,In Store,15,1547,103.13
+C0133,29,Female,Central,Returning,Online,23,2338,101.65
+C0134,39,Female,West,Returning,Mobile,18,1027,57.06
+C0135,66,Male,East,At Risk,In Store,11,973,88.45
+C0136,21,Male,West,At Risk,Mobile,12,309,25.75
+C0137,51,Other,Central,Loyal,In Store,16,552,34.5
+C0138,57,Other,North,Returning,In Store,26,1557,59.88
+C0139,23,Female,East,New,Online,13,378,29.08
+C0140,28,Other,South,At Risk,Online,4,1180,295.0
+C0141,31,Female,East,At Risk,Mobile,21,2182,103.9
+C0142,52,Male,West,At Risk,Mobile,16,590,36.88
+C0143,59,Female,North,New,Online,10,137,13.7
+C0144,51,Other,East,Loyal,In Store,14,1425,101.79
+C0145,55,Other,West,At Risk,In Store,27,2221,82.26
+C0146,54,Male,South,Loyal,Online,29,590,20.34
+C0147,48,Female,South,Loyal,In Store,10,1573,157.3
+C0148,47,Female,Central,Loyal,Online,20,731,36.55
+C0149,29,Female,North,New,In Store,6,678,113.0
+C0150,54,Male,East,Returning,Online,15,568,37.87
+C0151,53,Male,East,Returning,In Store,22,192,8.73
+C0152,46,Other,East,New,Online,6,2261,376.83
+C0153,43,Female,West,Loyal,Online,25,2095,83.8
+C0154,18,Male,East,At Risk,In Store,17,2287,134.53
+C0155,66,Female,Central,At Risk,In Store,22,2399,109.05
+C0156,62,Male,North,Returning,Mobile,24,510,21.25
+C0157,53,Female,West,Returning,In Store,10,528,52.8
+C0158,40,Female,Central,Returning,Mobile,11,428,38.91
+C0159,51,Male,South,New,Online,26,959,36.88
+C0160,52,Other,North,At Risk,Online,22,1874,85.18
+C0161,49,Other,Central,New,Mobile,20,1351,67.55
+C0162,41,Other,West,Loyal,In Store,5,1678,335.6
+C0163,41,Male,East,Loyal,In Store,10,99,9.9
+C0164,53,Other,West,At Risk,In Store,7,408,58.29
+C0165,36,Other,West,At Risk,Online,26,720,27.69
+C0166,55,Female,South,Loyal,In Store,3,2499,833.0
+C0167,51,Other,West,New,Online,3,1423,474.33
+C0168,44,Female,Central,At Risk,Mobile,14,1169,83.5
+C0169,54,Female,West,Loyal,Mobile,7,610,87.14
+C0170,49,Male,Central,Loyal,In Store,27,222,8.22
+C0171,53,Female,North,Returning,In Store,8,1948,243.5
+C0172,37,Other,East,At Risk,Online,4,1985,496.25
+C0173,49,Female,East,At Risk,Online,1,1052,1052.0
+C0174,56,Male,Central,At Risk,In Store,19,1531,80.58
+C0175,58,Female,East,New,In Store,23,1999,86.91
+C0176,28,Female,East,At Risk,Mobile,2,2432,1216.0
+C0177,26,Female,East,Loyal,In Store,6,1513,252.17
+C0178,58,Male,East,New,Mobile,2,1508,754.0
+C0179,30,Female,Central,Returning,Mobile,25,800,32.0
+C0180,38,Other,East,Loyal,Mobile,27,1345,49.81
+C0181,62,Other,Central,Loyal,Online,4,1534,383.5
+C0182,18,Male,East,At Risk,In Store,17,610,35.88
+C0183,39,Female,South,Returning,Online,4,717,179.25
+C0184,68,Other,Central,New,In Store,20,2338,116.9
+C0185,47,Female,North,At Risk,In Store,4,362,90.5
+C0186,37,Male,Central,Loyal,Online,5,1535,307.0
+C0187,63,Other,North,Returning,Online,1,1297,1297.0
+C0188,62,Female,East,Returning,Online,23,633,27.52
+C0189,26,Other,North,New,Online,14,371,26.5
+C0190,67,Male,North,Returning,Online,25,2033,81.32
+C0191,20,Female,West,New,In Store,19,2153,113.32
+C0192,20,Other,North,New,Online,10,321,32.1
+C0193,56,Female,South,Loyal,Online,19,891,46.89
+C0194,23,Other,East,Loyal,In Store,28,646,23.07
+C0195,28,Other,Central,Returning,Mobile,25,2100,84.0
+C0196,54,Other,North,Returning,Mobile,4,329,82.25
+C0197,30,Other,North,New,Online,6,1204,200.67
+C0198,50,Other,Central,Returning,In Store,12,1994,166.17
+C0199,61,Male,West,At Risk,Online,6,489,81.5
+C0200,50,Female,East,New,In Store,14,982,70.14
+C0201,25,Male,East,Loyal,Mobile,5,2178,435.6
+C0202,64,Male,West,New,In Store,3,216,72.0
+C0203,36,Other,East,At Risk,Online,20,1921,96.05
+C0204,53,Male,South,New,In Store,10,1718,171.8
+C0205,61,Female,West,New,In Store,6,1555,259.17
+C0206,46,Other,North,New,Online,22,2190,99.55
+C0207,43,Other,North,Returning,Online,23,1690,73.48
+C0208,41,Female,Central,At Risk,Online,11,865,78.64
+C0209,32,Male,East,Loyal,Mobile,24,1789,74.54
+C0210,43,Other,Central,At Risk,In Store,16,1508,94.25
+C0211,50,Male,North,New,In Store,5,1192,238.4
+C0212,49,Other,South,New,Online,8,2086,260.75
+C0213,65,Female,West,New,Online,27,266,9.85
+C0214,42,Male,Central,New,Online,5,1389,277.8
+C0215,60,Male,West,Returning,In Store,25,2179,87.16
+C0216,60,Other,East,Loyal,Mobile,16,2089,130.56
+C0217,52,Female,West,New,In Store,25,122,4.88
+C0218,46,Male,West,At Risk,Online,28,1338,47.79
+C0219,20,Other,East,Returning,In Store,18,774,43.0
+C0220,45,Other,West,At Risk,Online,10,600,60.0
+C0221,54,Other,Central,At Risk,In Store,22,2059,93.59
+C0222,53,Female,West,Loyal,In Store,17,690,40.59
+C0223,55,Other,East,Loyal,In Store,20,1597,79.85
+C0224,21,Female,South,Loyal,In Store,19,165,8.68
+C0225,69,Other,East,At Risk,Online,1,2441,2441.0
+C0226,45,Male,East,New,Mobile,12,1463,121.92
+C0227,33,Other,East,New,Mobile,8,1064,133.0
+C0228,22,Male,South,New,Mobile,4,1298,324.5
+C0229,38,Other,West,At Risk,In Store,15,203,13.53
+C0230,19,Female,East,At Risk,Mobile,19,1973,103.84
+C0231,42,Female,West,New,Mobile,19,1370,72.11
+C0232,61,Male,Central,Loyal,Online,11,893,81.18
+C0233,57,Male,South,At Risk,Mobile,12,1276,106.33
+C0234,68,Other,South,Loyal,In Store,27,358,13.26
+C0235,21,Male,South,New,Mobile,19,1267,66.68
+C0236,55,Male,East,New,Mobile,19,438,23.05
+C0237,69,Male,South,Loyal,Online,16,2225,139.06
+C0238,59,Male,West,Loyal,Online,17,1286,75.65
+C0239,44,Other,Central,At Risk,Mobile,9,1697,188.56
+C0240,66,Female,Central,Returning,Mobile,6,2292,382.0
+C0241,49,Other,West,Loyal,Mobile,22,922,41.91
+C0242,52,Other,North,Returning,In Store,30,1826,60.87
+C0243,47,Female,East,At Risk,In Store,8,655,81.88
+C0244,38,Female,West,Loyal,In Store,21,313,14.9
+C0245,59,Other,Central,Returning,In Store,9,707,78.56
+C0246,33,Female,North,Returning,In Store,5,515,103.0
+C0247,47,Male,West,New,Online,18,2038,113.22
+C0248,28,Female,East,Loyal,Mobile,5,1167,233.4
+C0249,53,Female,West,New,Online,21,770,36.67
+C0250,23,Male,North,At Risk,In Store,20,1335,66.75

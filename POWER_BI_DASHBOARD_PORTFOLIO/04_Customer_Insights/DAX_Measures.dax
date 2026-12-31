@@ -1,0 +1,4 @@
+Total Customers = DISTINCTCOUNT(Customers[Customer ID])
+Total Spend = SUM(Customers[Total Spend])
+Average Customer Spend = AVERAGE(Customers[Total Spend])
+Average Visits = AVERAGE(Customers[Visits])
